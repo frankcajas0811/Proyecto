@@ -1,0 +1,11 @@
+@CursosApi_HostAddress = http://localhost:5143
+
+GET {{CursosApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{CursosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
